@@ -1,4 +1,4 @@
-# intersection
+# ife
 ## DB(D)  Endpoint(E)  Latency(L)  Testing(T)  Ammeter(A)
 
 📣 Annoucing a new tool to calculate Cloud Database endpoint latency using SQL queries
